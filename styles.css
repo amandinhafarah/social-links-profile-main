@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background-color: hsl(0, 0%, 8%);
+    color: hsl(0, 0%, 100%);
+    display: flex;
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+    min-height: 100vh; /* Essencial: ocupa a altura total da tela */
+}
+
+main {
+    background-color: hsl(0, 0%, 12%);
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 340px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+h1 {
+    font-size: 1.5rem;
+    margin-top: 8px;
+}
+
+h2 {
+    font-size: 0.875rem;
+    color: hsl(75, 94%, 57%);
+    margin: 5px 0 20px 0;
+}
+
+p {
+    font-size: 0.8125rem;
+    color: white;
+    opacity: 0.75;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+nav {
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+
+}
+
+ul a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.875rem;
+    cursor: pointer;
+    background-color: hsl(0, 0%, 20%);
+    /* Cor de fundo da caixinha */
+    padding: 12px 70px;
+    /* Espaço interno (engorda a caixinha) */
+    border-radius: 8px;
+    /* Arredonda os cantos */
+    display: block;
+    /* Faz o link ocupar o espaço da caixa */
+    transition: 0.3s;
+    /* Suaviza a mudança de cor no hover */
+}
+
+ul a:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: black; /* Cor do texto no hover */
+}
+
+.attribution {
+    font-size: 0.6875rem;
+    text-align: center;
+    position: absolute; /* Posiciona o rodapé de forma absoluta */
+    bottom: 5px;
+    width: 100%;
+}
+
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+@media screen and (max-width: 375px) {
+    main {
+        width: 90%; /* Ajusta a largura para telas menores */
+
+    }
+
+    ul a {
+        padding: 12px 20px; /* Reduz o padding para telas menores */
+    }
+    
+}
